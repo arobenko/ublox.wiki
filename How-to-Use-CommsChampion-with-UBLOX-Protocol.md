@@ -12,7 +12,17 @@ When u-blox receiver is first powered up, it starts sending NMEA text messages o
 
 ![ublox running](https://github.com/arobenko/archive/raw/master/ublox/wiki/ublox_running.png)
 
+The u-blox receiver needs to be configured not to send the NMEA text messages out. For this purpose **CFG-PRT** message can be used. Click on <img src="https://github.com/arobenko/comms_champion/raw/master/comms_champion/app/cc_view/src/image/add.png" width=20> and find **CFG-PRT (USB)** message, then modify **inProtoMask** and **outProtoMask** fields.
 
-TODO
+![CFG-PRT configuration](https://github.com/arobenko/archive/raw/master/ublox/wiki/cfg_prt.png)
+
+After clicking OK button, the message will appear in the bottom left "send" area. Click on its <img src="https://github.com/arobenko/comms_champion/raw/master/comms_champion/app/cc_view/src/image/start.png" width=20> button to send the prepared **CFG-PRT** message out.
+
+![CFG-PRT sent](https://github.com/arobenko/archive/raw/master/ublox/wiki/cfg_prt_ack.png)
+
+The **ACK-ACK** message should be received back and NMEA output stopped. Now, other configuration / polling messages can be created and sent to the device. The contents of response messages can be inspected by clicking on them.
+
+![exchanging messages](https://github.com/arobenko/archive/raw/master/ublox/wiki/messages_exchange.png)
+
 
 
